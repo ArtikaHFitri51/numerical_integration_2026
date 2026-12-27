@@ -8,33 +8,33 @@ Aplikasi ini dibuat untuk menghitung pendekatan nilai integral tentu menggunakan
 
 Aplikasi ini direncanakan menggunakan lima metode:
 
-**1. Rectangle Rule (Metode Segiempat)
+**1. Rectangle Rule (Metode Segiempat)**
 
-**2. Trapezoidal Rule (Metode Trapesium)
+**2. Trapezoidal Rule (Metode Trapesium)**
 
-**3. Midpoint Rule (Metode Titik Tengah)
+**3. Midpoint Rule (Metode Titik Tengah)**
 
-**4. Simpson 1/3
+**4. Simpson 1/3**
 
-**5. Simpson 3/8
+**5. Simpson 3/8**
 
 ## 3. Mode Input
 
 Aplikasi menyediakan dua pilihan mode input:
 
-**1. Fungsi Matematika: pengguna memasukkan persamaan fungsi secara langsung.
+**1. Fungsi Matematika: pengguna memasukkan persamaan fungsi secara langsung.**
 
-**2. Data Tabel: pengguna memasukkan pasangan nilai x dan f(x).
+**2. Data Tabel: pengguna memasukkan pasangan nilai x dan f(x).**
 
 ## 4. Teknologi yang Digunakan
 
-**1. Python
+**1. Python**
 
-**2. Streamlit
+**2. Streamlit**
 
-**3. GitHub
+**3. GitHub**
 
-**4. Streamlit Community Cloud
+**4. Streamlit Community Cloud**
 
 ## 5. Pengembangan Aplikasi
 
@@ -103,13 +103,17 @@ Metode Trapesium dalam Newton-Cotes menggunakan pendekatan polinomial berderajat
 **Rumus satu pias:**
 
 $$
+
 I \approx \frac{h}{2}[f(x_0)+f(x_1)]
+
 $$
 
 **Rumus komposit:**
 
 $$
+
 I \approx \frac{h}{2}\left[f_0+2\sum_{i=1}^{n-1}f_i+f_n\right]
+
 $$
 
 Keterangan:
@@ -133,13 +137,17 @@ Metode Simpson 1/3 menggunakan pendekatan polinomial berderajat dua atau berbent
 **Rumus satu penerapan:**
 
 $$
+
 I \approx \frac{h}{3}[f(x_0)+4f(x_1)+f(x_2)]
+
 $$
 
 **Rumus komposit:**
 
 $$
+
 I \approx \frac{h}{3}\left[f_0+4\sum_{\text{indeks ganjil}}f_i+2\sum_{\substack{\text{indeks genap}\\i\ne 0,n}}f_i+f_n\right]
+
 $$
 
 **Ketentuan:** Jumlah pias (n) harus genap, misalnya 2, 4, 6, atau 8.
@@ -151,13 +159,17 @@ Metode Simpson 3/8 menggunakan pendekatan polinomial berderajat tiga atau berben
 **Rumus satu penerapan:**
 
 $$
+
 I \approx \frac{3h}{8}[f(x_0)+3f(x_1)+3f(x_2)+f(x_3)]
+
 $$
 
 **Rumus komposit:**
 
 $$
+
 I \approx \frac{3h}{8}\left[f_0+3\sum_{\substack{1\le i<n\\3\nmid i}}f_i+2\sum_{\substack{3\le i<n\\3\mid i}}f_i+f_n\right]
+
 $$
 
 **Ketentuan:** Jumlah pias (n) harus merupakan kelipatan tiga, misalnya 3, 6, 9, atau 12.
