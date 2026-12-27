@@ -102,19 +102,13 @@ Metode Trapesium dalam Newton-Cotes menggunakan pendekatan polinomial berderajat
 
 **Rumus satu pias:**
 
-$$
 
-I \approx \frac{h}{2}[f(x_0)+f(x_1)]
+I ≈ (h / 2) × [f(x₀) + f(x₁)]
 
-$$
 
 **Rumus komposit:**
 
-$$
-
-I \approx \frac{h}{2}\left[f_0+2\sum_{i=1}^{n-1}f_i+f_n\right]
-
-$$
+I ≈ (h / 2) × [f₀ + 2(f₁ + f₂ + ... + fₙ₋₁) + fₙ]
 
 Keterangan:
 - h: lebar setiap pias.
@@ -136,19 +130,11 @@ Metode Simpson 1/3 menggunakan pendekatan polinomial berderajat dua atau berbent
 
 **Rumus satu penerapan:**
 
-$$
-
-I \approx \frac{h}{3}[f(x_0)+4f(x_1)+f(x_2)]
-
-$$
+I ≈ (h / 3) × [f(x₀) + 4f(x₁) + f(x₂)]
 
 **Rumus komposit:**
 
-$$
-
-I \approx \frac{h}{3}\left[f_0+4\sum_{\text{indeks ganjil}}f_i+2\sum_{\substack{\text{indeks genap}\\i\ne 0,n}}f_i+f_n\right]
-
-$$
+I ≈ (h / 3) × [f₀ + 4(f₁ + f₃ + ...) + 2(f₂ + f₄ + ...) + fₙ]
 
 **Ketentuan:** Jumlah pias (n) harus genap, misalnya 2, 4, 6, atau 8.
 
@@ -158,18 +144,10 @@ Metode Simpson 3/8 menggunakan pendekatan polinomial berderajat tiga atau berben
 
 **Rumus satu penerapan:**
 
-$$
-
-I \approx \frac{3h}{8}[f(x_0)+3f(x_1)+3f(x_2)+f(x_3)]
-
-$$
+I ≈ (3h / 8) × [f(x₀) + 3f(x₁) + 3f(x₂) + f(x₃)]
 
 **Rumus komposit:**
 
-$$
-
-I \approx \frac{3h}{8}\left[f_0+3\sum_{\substack{1\le i<n\\3\nmid i}}f_i+2\sum_{\substack{3\le i<n\\3\mid i}}f_i+f_n\right]
-
-$$
+I ≈ (3h / 8) × [f₀ + 3(f₁ + f₂ + f₄ + f₅ + ...) + 2(f₃ + f₆ + ...) + fₙ]
 
 **Ketentuan:** Jumlah pias (n) harus merupakan kelipatan tiga, misalnya 3, 6, 9, atau 12.
