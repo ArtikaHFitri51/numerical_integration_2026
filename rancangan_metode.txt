@@ -1,0 +1,235 @@
+RANCANGAN METODE INTEGRASI NUMERIK
+Proyek Tugas 2 Komputasi Numerik
+Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
+
+
+6. RANCANGAN METODE INTEGRASI NUMERIK
+
+Bagian ini menjelaskan metode-metode integrasi numerik yang direncanakan untuk diterapkan dalam aplikasi. Metode dibagi menjadi dua kelompok utama, yaitu Metode Pias dan Metode Newton-Cotes. Setiap kelompok memiliki pendekatan yang berbeda dalam memperkirakan nilai integral tentu.
+
+Secara umum, integral tentu yang akan dihitung memiliki bentuk:
+
+I = ∫ₐᵇ f(x) dx
+
+Keterangan:
+I = nilai integral tentu yang akan diperkirakan.
+a = batas bawah integrasi.
+b = batas atas integrasi.
+f(x) = fungsi yang akan diintegralkan.
+
+
+
+6.1 Metode Pias
+
+Metode Pias merupakan salah satu pendekatan untuk memperkirakan nilai integral tentu dengan membagi daerah integrasi menjadi beberapa bagian atau pias. Setiap pias digunakan untuk memperkirakan sebagian luas daerah di bawah kurva. Seluruh perkiraan luas pias kemudian dijumlahkan untuk memperoleh pendekatan nilai integral.
+
+Lebar setiap pias dihitung menggunakan:
+
+h = (b - a) / n
+
+Titik-titik pembagi pada interval dapat ditentukan dengan:
+
+xᵢ = a + ih
+
+dengan i = 0, 1, 2, ..., n.
+
+Dalam aplikasi ini, metode Pias yang akan digunakan meliputi:
+
+1. Rectangle Rule (Metode Segiempat)
+
+Metode ini memperkirakan luas daerah di bawah kurva menggunakan bentuk segiempat atau persegi panjang. Tinggi setiap persegi panjang ditentukan berdasarkan nilai fungsi pada titik yang dipilih di dalam atau di ujung pias.
+
+Untuk satu pias, pendekatannya dapat menggunakan titik ujung kiri:
+
+I ≈ h × f(x₀)
+
+atau titik ujung kanan:
+
+I ≈ h × f(x₁)
+
+Pada pendekatan satu pias dengan menggunakan nilai rata-rata kedua ujung, bentuk rumusnya adalah:
+
+I ≈ (h / 2) × [f(x₀) + f(x₁)]
+
+Untuk aturan gabungan, rumus yang digunakan dalam materi adalah:
+
+I ≈ (h/2) [f₀ + 2Σfᵢ + fₙ]
+
+Rumus gabungan tersebut dituliskan mengikuti bentuk yang tercantum dalam materi perkuliahan. Dalam penerapan program, indeks titik dan nilai fungsi akan disusun sesuai dengan jumlah pias yang dimasukkan pengguna.
+
+2. Trapezoidal Rule (Metode Trapesium)
+
+Metode ini memperkirakan luas daerah di bawah kurva dengan membentuk trapesium pada setiap pias. Dua titik ujung pada setiap pias dihubungkan oleh garis lurus. Luas dari setiap trapesium dihitung, kemudian seluruh luasnya dijumlahkan untuk memperoleh pendekatan nilai integral.
+
+Untuk satu pias, rumusnya adalah:
+
+I ≈ (h / 2) × [f(x₀) + f(x₁)]
+
+Rumus trapesium gabungan:
+
+I ≈ (h/2) [f₀ + 2Σfᵢ + fₙ]
+
+Metode Trapesium pada kelompok Metode Pias menekankan pembagian daerah integrasi menjadi pias-pias yang berbentuk trapesium. Penjelasan ini berfokus pada pendekatan geometris untuk memperkirakan luas di bawah kurva.
+
+3. Midpoint Rule (Metode Titik Tengah)
+
+Metode ini memperkirakan nilai integral dengan menggunakan nilai fungsi pada titik tengah setiap pias. Setiap pias diperkirakan sebagai persegi panjang, dengan tinggi persegi panjang ditentukan berdasarkan nilai fungsi pada titik tengah pias tersebut.
+
+Titik tengah setiap pias ditentukan menggunakan:
+
+xᵢ₊₁/₂ = a + (i + 1/2)h
+
+Rumus yang digunakan:
+
+I ≈ h Σ f(xᵢ₊₁/₂)
+
+Penjumlahan dilakukan untuk seluruh pias, yaitu dari i = 0 sampai i = n-1.
+
+Keterangan:
+
+I = pendekatan nilai integral.
+a = batas bawah integrasi.
+b = batas atas integrasi.
+n = jumlah pias.
+h = lebar setiap pias, dengan h = (b-a)/n.
+xᵢ = titik pembagi pada interval integrasi.
+fᵢ = nilai fungsi pada titik ke-i.
+xᵢ₊₁/₂ = titik tengah setiap pias.
+f(xᵢ₊₁/₂) = nilai fungsi pada titik tengah setiap pias.
+
+
+
+6.2 Metode Newton-Cotes
+
+Metode Newton-Cotes merupakan metode integrasi numerik yang menggunakan pendekatan polinomial untuk memperkirakan nilai integral tentu. Pada metode ini, fungsi f(x) dihampiri menggunakan polinomial interpolasi. Selanjutnya, polinomial tersebut diintegralkan untuk memperoleh pendekatan nilai integral.
+
+Dalam aplikasi ini, metode Newton-Cotes yang dibahas meliputi Metode Trapesium, Simpson 1/3, dan Simpson 3/8.
+
+1. Metode Trapesium (Newton-Cotes)
+
+Metode Trapesium dalam Newton-Cotes menggunakan pendekatan polinomial berderajat satu atau garis lurus untuk memperkirakan luas di bawah kurva. Garis lurus tersebut menghubungkan dua titik fungsi yang berdekatan.
+
+Rumus satu pias:
+
+I ≈ (h / 2) × [f(x₀) + f(x₁)]
+
+Rumus komposit:
+
+I ≈ (h / 2) × [f₀ + 2(f₁ + f₂ + ... + fₙ₋₁) + fₙ]
+
+Keterangan:
+
+h: lebar setiap pias.
+n: jumlah pias.
+fᵢ: nilai fungsi pada titik ke-i.
+
+Perbedaan Metode Trapesium dalam Metode Pias dan Newton-Cotes:
+
+Metode Trapesium bukan dua metode yang berbeda secara matematis. Keduanya menggunakan aturan dan rumus perhitungan yang sama, tetapi memiliki sudut pandang penjelasan yang berbeda.
+
+Metode Pias: Trapesium dijelaskan berdasarkan bentuk geometris setiap pias yang digunakan untuk memperkirakan luas di bawah kurva.
+
+Newton-Cotes: Trapesium dijelaskan berdasarkan pendekatan polinomial berderajat satu (linear) untuk memperkirakan fungsi.
+
+Oleh karena itu, dalam aplikasi Metode Trapesium disediakan dalam dua versi pilihan, yaitu:
+
+- Trapesium (Metode Pias).
+- Trapesium (Newton-Cotes).
+
+Pengguna hanya dapat memilih satu versi untuk digunakan dalam satu perhitungan. Pengguna tidak harus memilih atau menjalankan kedua versi secara bersamaan. Kedua pilihan tersebut memiliki dasar rumus dan algoritma perhitungan yang sama, tetapi penjelasan konsep, kelompok metode, dan keterangan yang ditampilkan disesuaikan dengan versi yang dipilih pengguna.
+
+2. Metode Simpson 1/3
+
+Metode Simpson 1/3 menggunakan pendekatan polinomial berderajat dua atau berbentuk parabola untuk memperkirakan nilai integral. Pendekatan parabola dibentuk melalui tiga titik yang berjarak sama. Metode ini dapat digunakan untuk satu penerapan maupun beberapa segmen secara komposit.
+
+Rumus satu penerapan:
+
+I ≈ (h / 3) × [f(x₀) + 4f(x₁) + f(x₂)]
+
+Rumus komposit:
+
+I ≈ (h / 3) × [f₀ + 4(f₁ + f₃ + ...) + 2(f₂ + f₄ + ...) + fₙ]
+
+Pada rumus komposit, nilai fungsi pada indeks ganjil selain titik awal dan akhir dikalikan empat, sedangkan nilai fungsi pada indeks genap di antara titik awal dan akhir dikalikan dua.
+
+Ketentuan:
+Jumlah pias (n) harus genap, misalnya 2, 4, 6, atau 8. Jika jumlah pias yang dimasukkan tidak genap, aplikasi akan memberikan keterangan bahwa Simpson 1/3 komposit tidak dapat digunakan dengan jumlah pias tersebut.
+
+3. Metode Simpson 3/8
+
+Metode Simpson 3/8 menggunakan pendekatan polinomial berderajat tiga atau berbentuk kurva kubik untuk memperkirakan nilai integral. Satu penerapan metode ini menggunakan empat titik yang berjarak sama. Untuk penerapan komposit, perhitungan dilakukan dengan menggabungkan beberapa kelompok tiga pias.
+
+Rumus satu penerapan:
+
+I ≈ (3h / 8) × [f(x₀) + 3f(x₁) + 3f(x₂) + f(x₃)]
+
+Rumus komposit:
+
+I ≈ (3h / 8) × [f₀ + 3(f₁ + f₂ + f₄ + f₅ + ...) + 2(f₃ + f₆ + ...) + fₙ]
+
+Pada rumus komposit, nilai fungsi pada indeks yang bukan kelipatan tiga dikalikan tiga, sedangkan nilai fungsi pada indeks kelipatan tiga di antara titik awal dan titik akhir dikalikan dua.
+
+Ketentuan:
+Jumlah pias (n) harus merupakan kelipatan tiga, misalnya 3, 6, 9, atau 12. Jika jumlah pias tidak memenuhi ketentuan tersebut, aplikasi akan memberikan keterangan bahwa Simpson 3/8 komposit tidak dapat digunakan dengan jumlah pias yang dimasukkan.
+
+Catatan:
+Materi presentasi dosen menyebut Simpson 3/8 sebagai pendekatan menggunakan fungsi kubik. Ketentuan jumlah pias kelipatan tiga merupakan persyaratan matematis untuk aturan komposit Simpson 3/8.
+
+
+
+6.3 Metode yang Digunakan dalam Aplikasi
+
+Berdasarkan pembagian kelompok metode dan rancangan yang telah ditentukan, aplikasi akan menyediakan pilihan metode sebagai berikut:
+
+Kelompok Metode Pias:
+1. Rectangle Rule (Metode Segiempat).
+2. Trapezoidal Rule (Metode Trapesium).
+3. Midpoint Rule (Metode Titik Tengah).
+
+Kelompok Metode Newton-Cotes:
+1. Metode Trapesium (Newton-Cotes).
+2. Metode Simpson 1/3.
+3. Metode Simpson 3/8.
+
+Dengan demikian, terdapat enam pilihan metode/versi yang dapat dipilih pengguna di dalam aplikasi. Metode Trapesium muncul dalam dua kelompok sebagai dua versi pilihan penjelasan, tetapi pengguna hanya memilih salah satunya untuk satu perhitungan. Secara matematis, kedua versi Trapesium menggunakan rumus dan dasar algoritma perhitungan yang sama.
+
+Gauss Quadrature tidak dimasukkan ke dalam rancangan awal aplikasi karena materi yang telah ditinjau baru menyebutkannya sebagai salah satu klasifikasi metode integrasi numerik dan belum menjadi pembahasan rumus serta algoritma yang akan diterapkan dalam aplikasi.
+
+
+
+6.4 Jenis Data Masukan
+
+Aplikasi direncanakan menerima dua jenis masukan:
+
+1. Fungsi Matematika
+
+Pengguna memasukkan:
+- Persamaan fungsi f(x), misalnya x**2 + 2*x + 1.
+- Batas bawah integrasi (a).
+- Batas atas integrasi (b).
+- Jumlah pias (n).
+
+Dari masukan tersebut, aplikasi akan menentukan titik-titik perhitungan, menghitung nilai fungsi pada titik yang diperlukan, dan menerapkan rumus metode yang dipilih.
+
+2. Tabel Data
+
+Pengguna memasukkan pasangan nilai x dan f(x). Data tersebut digunakan sebagai dasar perhitungan numerik tanpa harus memasukkan persamaan fungsi secara langsung.
+
+Untuk metode komposit yang memerlukan jarak seragam, nilai x harus disusun secara berurutan dan memiliki jarak antar titik yang sama. Aplikasi perlu memeriksa susunan data dan jarak antar titik sebelum melakukan perhitungan. Jika persyaratan metode tidak terpenuhi, aplikasi akan menampilkan keterangan yang sesuai agar hasil perhitungan tidak dipaksakan.
+
+
+
+6.5 Ketentuan Umum Penerapan Metode
+
+Agar perhitungan dapat dilakukan dengan benar, beberapa ketentuan umum yang perlu diperhatikan adalah:
+
+1. Batas bawah integrasi (a) dan batas atas integrasi (b) harus dimasukkan oleh pengguna.
+2. Jumlah pias (n) harus berupa bilangan bulat positif.
+3. Lebar pias dihitung dengan h = (b-a)/n.
+4. Metode Simpson 1/3 komposit mensyaratkan jumlah pias genap.
+5. Metode Simpson 3/8 komposit mensyaratkan jumlah pias merupakan kelipatan tiga.
+6. Metode yang menggunakan tabel data dengan jarak seragam memerlukan nilai x yang berurutan dan memiliki selisih yang sama.
+7. Jika persyaratan suatu metode tidak terpenuhi, aplikasi harus menampilkan pesan penjelasan dan tidak memaksakan proses perhitungan.
+8. Untuk dua versi Metode Trapesium, pengguna hanya memilih salah satu versi dalam satu proses perhitungan. Walaupun keduanya menggunakan dasar rumus yang sama, informasi kelompok dan penjelasan metode yang ditampilkan mengikuti versi yang dipilih.
+
+Ketentuan-ketentuan tersebut digunakan sebagai dasar dalam penyusunan algoritma perhitungan dan validasi input pada tahap pengembangan
