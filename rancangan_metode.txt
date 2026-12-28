@@ -35,6 +35,7 @@ dengan i = 0, 1, 2, ..., n.
 
 Dalam aplikasi ini, metode Pias yang akan digunakan meliputi:
 
+
 1. Rectangle Rule (Metode Segiempat)
 
 Metode ini memperkirakan luas daerah di bawah kurva menggunakan bentuk segiempat atau persegi panjang. Tinggi setiap persegi panjang ditentukan berdasarkan nilai fungsi pada titik yang dipilih di dalam atau di ujung pias.
@@ -57,6 +58,7 @@ I ≈ (h/2) [f₀ + 2Σfᵢ + fₙ]
 
 Rumus gabungan tersebut dituliskan mengikuti bentuk yang tercantum dalam materi perkuliahan. Dalam penerapan program, indeks titik dan nilai fungsi akan disusun sesuai dengan jumlah pias yang dimasukkan pengguna.
 
+
 2. Trapezoidal Rule (Metode Trapesium)
 
 Metode ini memperkirakan luas daerah di bawah kurva dengan membentuk trapesium pada setiap pias. Dua titik ujung pada setiap pias dihubungkan oleh garis lurus. Luas dari setiap trapesium dihitung, kemudian seluruh luasnya dijumlahkan untuk memperoleh pendekatan nilai integral.
@@ -70,6 +72,7 @@ Rumus trapesium gabungan:
 I ≈ (h/2) [f₀ + 2Σfᵢ + fₙ]
 
 Metode Trapesium pada kelompok Metode Pias menekankan pembagian daerah integrasi menjadi pias-pias yang berbentuk trapesium. Penjelasan ini berfokus pada pendekatan geometris untuk memperkirakan luas di bawah kurva.
+
 
 3. Midpoint Rule (Metode Titik Tengah)
 
@@ -105,6 +108,7 @@ Metode Newton-Cotes merupakan metode integrasi numerik yang menggunakan pendekat
 
 Dalam aplikasi ini, metode Newton-Cotes yang dibahas meliputi Metode Trapesium, Simpson 1/3, dan Simpson 3/8.
 
+
 1. Metode Trapesium (Newton-Cotes)
 
 Metode Trapesium dalam Newton-Cotes menggunakan pendekatan polinomial berderajat satu atau garis lurus untuk memperkirakan luas di bawah kurva. Garis lurus tersebut menghubungkan dua titik fungsi yang berdekatan.
@@ -138,6 +142,7 @@ Oleh karena itu, dalam aplikasi Metode Trapesium disediakan dalam dua versi pili
 
 Pengguna hanya dapat memilih satu versi untuk digunakan dalam satu perhitungan. Pengguna tidak harus memilih atau menjalankan kedua versi secara bersamaan. Kedua pilihan tersebut memiliki dasar rumus dan algoritma perhitungan yang sama, tetapi penjelasan konsep, kelompok metode, dan keterangan yang ditampilkan disesuaikan dengan versi yang dipilih pengguna.
 
+
 2. Metode Simpson 1/3
 
 Metode Simpson 1/3 menggunakan pendekatan polinomial berderajat dua atau berbentuk parabola untuk memperkirakan nilai integral. Pendekatan parabola dibentuk melalui tiga titik yang berjarak sama. Metode ini dapat digunakan untuk satu penerapan maupun beberapa segmen secara komposit.
@@ -154,6 +159,7 @@ Pada rumus komposit, nilai fungsi pada indeks ganjil selain titik awal dan akhir
 
 Ketentuan:
 Jumlah pias (n) harus genap, misalnya 2, 4, 6, atau 8. Jika jumlah pias yang dimasukkan tidak genap, aplikasi akan memberikan keterangan bahwa Simpson 1/3 komposit tidak dapat digunakan dengan jumlah pias tersebut.
+
 
 3. Metode Simpson 3/8
 
