@@ -8,3 +8,232 @@ Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
 Aplikasi integrasi numerik dirancang untuk membantu pengguna menghitung nilai integral tentu menggunakan metode-metode yang telah dibahas pada bagian rancangan metode. Aplikasi dikembangkan menggunakan Python dan Streamlit dengan tujuan menyediakan proses perhitungan yang sistematis, hasil yang mudah diperiksa, serta visualisasi grafik yang menyesuaikan metode integrasi yang dipilih.
 
 Secara matematis, aplikasi mencakup lima metode yang berbeda, yaitu Rectangle Rule, Trapezoidal Rule, Midpoint Rule, Simpson 1/3, dan Simpson 3/8. Namun, pilihan Trapezoidal Rule ditampilkan dalam dua versi berdasarkan kelompok pembahasannya, yaitu Trapesium (Metode Pias) dan Trapesium (Newton-Cotes). Dengan demikian, terdapat enam pilihan versi pada bagian pemilihan metode. Pengguna hanya memilih satu versi untuk satu proses perhitungan. Kedua versi Trapesium menggunakan dasar rumus dan algoritma perhitungan yang sama, sedangkan penjelasan konsep yang ditampilkan mengikuti kelompok metode yang dipilih.
+
+
+
+7.1 Jenis Input
+
+Aplikasi menyediakan dua pilihan input agar pengguna dapat melakukan perhitungan berdasarkan bentuk data yang dimiliki.
+
+
+A. Fungsi Matematika
+
+Pada jenis input ini, pengguna memasukkan persamaan fungsi yang akan diintegralkan. Selain persamaan fungsi, pengguna juga memasukkan parameter integral yang diperlukan.
+
+Data yang dimasukkan meliputi:
+- Persamaan fungsi f(x), misalnya x**2 + 2*x + 1.
+- Batas bawah integral (a).
+- Batas atas integral (b).
+- Jumlah pias (n).
+
+Setelah data dimasukkan, aplikasi akan menggunakan persamaan fungsi untuk menghitung nilai fungsi pada titik-titik yang diperlukan oleh metode terpilih. Titik perhitungan ditentukan berdasarkan batas integral dan jumlah pias. Untuk metode titik tengah, aplikasi juga menentukan titik tengah setiap pias.
+
+
+B. Tabel Data
+
+Pada jenis input ini, pengguna memasukkan pasangan nilai x dan f(x) dalam bentuk tabel. Data tersebut digunakan sebagai dasar perhitungan numerik tanpa harus memasukkan persamaan fungsi secara langsung.
+
+Data yang dimasukkan berupa:
+- Nilai x sebagai titik data.
+- Nilai f(x) sebagai nilai fungsi pada setiap titik.
+
+Aplikasi akan memeriksa apakah data telah dimasukkan secara lengkap dan berurutan. Untuk metode komposit yang memerlukan jarak seragam, jarak antara nilai x harus sama. Apabila persyaratan tersebut tidak terpenuhi, aplikasi akan memberikan keterangan agar pengguna dapat memperbaiki data sebelum perhitungan dilakukan.
+
+Kedua jenis input tersebut disediakan agar pengguna dapat memilih cara memasukkan data sesuai kebutuhan. Pengguna tidak perlu memasukkan persamaan fungsi apabila data yang tersedia sudah berbentuk tabel.
+
+
+
+7.2 Mode Perhitungan
+
+Aplikasi menyediakan dua mode penggunaan, yaitu perhitungan satu metode dan perbandingan metode.
+
+
+A. Perhitungan Satu Metode
+
+Pada mode ini, pengguna memasukkan data integral, kemudian memilih satu metode atau versi metode yang ingin digunakan. Pilihan yang tersedia adalah:
+
+Kelompok Metode Pias:
+1. Rectangle Rule (Metode Segiempat).
+2. Trapesium (Metode Pias).
+3. Midpoint Rule (Metode Titik Tengah).
+
+Kelompok Metode Newton-Cotes:
+1. Trapesium (Newton-Cotes).
+2. Simpson 1/3.
+3. Simpson 3/8.
+
+Pengguna hanya memilih satu pilihan untuk satu proses perhitungan. Apabila pengguna memilih salah satu versi Trapesium, aplikasi akan menampilkan penjelasan sesuai kelompok yang dipilih. Dasar perhitungan kedua versi tersebut tetap sama karena keduanya menggunakan aturan trapesium.
+
+Setelah metode dipilih, aplikasi menampilkan proses perhitungan secara terperinci. Informasi yang ditampilkan mencakup data input, lebar pias, tabel titik perhitungan, nilai fungsi, rumus, substitusi angka, operasi matematika bertahap, grafik, dan hasil akhir.
+
+
+B. Perbandingan Semua Metode
+
+Pada mode ini, pengguna memasukkan data integral satu kali, kemudian aplikasi melakukan perhitungan menggunakan metode-metode yang memenuhi persyaratan input.
+
+Hasil perhitungan ditampilkan dalam tabel perbandingan agar pengguna dapat melihat perbedaan hasil pendekatan dari setiap metode. Perbandingan mencakup nilai integral hasil perhitungan dan, jika tersedia, selisih terhadap nilai integral eksak.
+
+Untuk menghindari penghitungan ganda terhadap metode yang secara matematis sama, kedua versi Trapesium dapat ditampilkan sebagai satu pendekatan numerik dalam tabel perbandingan, dengan keterangan bahwa pendekatan tersebut dapat dijelaskan melalui kelompok Metode Pias maupun Newton-Cotes. Sementara itu, pada mode perhitungan satu metode, kedua versi tetap tersedia sebagai pilihan terpisah.
+
+Jika suatu metode tidak memenuhi ketentuan jumlah pias, aplikasi menampilkan keterangan bahwa metode tersebut tidak dapat digunakan dengan parameter yang dimasukkan. Aplikasi tidak memaksakan perhitungan pada metode yang persyaratannya belum terpenuhi.
+
+Jika nilai integral eksak dapat ditentukan dari fungsi yang dimasukkan, aplikasi dapat menampilkan perbandingan hasil numerik terhadap nilai eksak. Jika nilai eksak tidak tersedia, aplikasi tetap menampilkan hasil pendekatan numerik tanpa membuat nilai pembanding.
+
+
+
+7.3 Langkah Perhitungan Sistematis
+
+Setiap hasil perhitungan harus disajikan secara berurutan dan tidak langsung menampilkan hasil akhir. Penyajian langkah perhitungan dibuat agar pengguna dapat memahami proses penerapan rumus dan memeriksa setiap operasi matematika yang dilakukan aplikasi.
+
+Susunan langkah perhitungan yang direncanakan adalah sebagai berikut:
+
+1. Diketahui
+   Menampilkan informasi data yang digunakan, yaitu fungsi matematika atau tabel data, batas bawah integral (a), batas atas integral (b), dan jumlah pias (n).
+
+2. Ditanya
+   Menampilkan nilai integral tentu yang akan dicari berdasarkan fungsi dan batas integrasi yang dimasukkan.
+
+3. Menghitung lebar pias
+   Menghitung lebar setiap pias menggunakan h = (b - a) / n. Nilai h ditampilkan agar pengguna mengetahui lebar interval yang digunakan dalam proses perhitungan.
+
+4. Menentukan titik perhitungan
+   Menampilkan titik-titik x yang digunakan oleh metode. Untuk metode yang menggunakan titik ujung, aplikasi menampilkan titik pembagi interval. Untuk Midpoint Rule, aplikasi menampilkan titik tengah setiap pias.
+
+5. Menghitung nilai fungsi
+   Menampilkan nilai fungsi pada setiap titik yang diperlukan, yaitu f(xᵢ) atau f(xᵢ₊₁/₂), sesuai dengan metode yang dipilih. Jika menggunakan input tabel, nilai fungsi diambil dari data yang dimasukkan pengguna.
+
+6. Menuliskan rumus metode
+   Menampilkan rumus integrasi numerik yang sesuai dengan metode atau versi metode yang dipilih. Penjelasan rumus juga disesuaikan dengan kelompok metode, terutama untuk pilihan Trapesium pada Metode Pias dan Newton-Cotes.
+
+7. Substitusi nilai
+   Memasukkan nilai lebar pias dan nilai fungsi ke dalam rumus. Tahap ini memperlihatkan hubungan antara rumus umum dengan data yang digunakan.
+
+8. Proses operasi
+   Menampilkan proses penjumlahan, perkalian, dan operasi matematika lainnya secara bertahap. Perhitungan tidak hanya menampilkan bentuk rumus yang sudah diisi, tetapi juga menunjukkan hasil operasi antara agar prosesnya dapat diperiksa.
+
+9. Hasil akhir
+   Menampilkan pendekatan nilai integral dalam format angka yang jelas. Hasil akhir diberi keterangan bahwa nilai tersebut merupakan hasil pendekatan numerik.
+
+10. Analisis singkat
+    Menampilkan penjelasan singkat mengenai hasil perhitungan. Jika nilai integral eksak tersedia, hasil numerik dapat dibandingkan dengan nilai eksak untuk melihat selisih atau galatnya. Jika menggunakan mode perbandingan, analisis dapat menjelaskan perbedaan hasil dari metode-metode yang dihitung.
+
+Dengan susunan tersebut, pengguna dapat mengikuti proses perhitungan mulai dari informasi awal hingga memperoleh hasil integral.
+
+
+
+7.4 Visualisasi Grafik
+
+Aplikasi menyediakan grafik dinamis yang dibentuk berdasarkan fungsi atau data yang dimasukkan pengguna dan metode integrasi yang dipilih. Grafik bukan gambar statis yang ditempelkan, melainkan dihasilkan berdasarkan input dan perhitungan aktual aplikasi.
+
+Grafik direncanakan menampilkan:
+- Kurva fungsi asli jika pengguna memasukkan fungsi matematika.
+- Bentuk pendekatan numerik sesuai metode yang dipilih.
+- Titik pembagi atau titik evaluasi yang digunakan dalam perhitungan.
+- Daerah luas yang diperkirakan oleh metode integrasi.
+- Batas bawah dan batas atas interval integrasi.
+
+Bentuk pendekatan grafik disesuaikan dengan karakteristik setiap metode:
+
+1. Rectangle Rule
+   Grafik menampilkan pias berbentuk persegi panjang. Tinggi setiap persegi panjang ditentukan berdasarkan nilai fungsi pada titik ujung yang digunakan, yaitu titik ujung kiri atau kanan sesuai pilihan penerapan metode.
+
+2. Trapezoidal Rule
+   Grafik menampilkan pias berbentuk trapesium. Sisi atas setiap trapesium berupa garis lurus yang menghubungkan nilai fungsi pada dua titik ujung pias.
+
+3. Midpoint Rule
+   Grafik menampilkan pias berbentuk persegi panjang dengan tinggi berdasarkan nilai fungsi di titik tengah setiap pias. Posisi titik tengah perlu terlihat agar pengguna dapat membedakan metode ini dari pendekatan persegi panjang berdasarkan titik ujung.
+
+4. Simpson 1/3
+   Grafik menampilkan pendekatan parabola yang dibentuk melalui kelompok tiga titik berjarak sama. Kurva interpolasi parabola digunakan untuk menggambarkan pendekatan luas pada setiap kelompok dua pias.
+
+5. Simpson 3/8
+   Grafik menampilkan pendekatan polinomial kubik yang dibentuk melalui kelompok empat titik berjarak sama. Kurva interpolasi kubik digunakan untuk menggambarkan pendekatan luas pada setiap kelompok tiga pias.
+
+Untuk Simpson 1/3 dan Simpson 3/8, grafik harus memperlihatkan bentuk kurva interpolasi yang sesuai. Grafik tidak boleh hanya menggambarkan persegi panjang atau trapesium karena bentuk tersebut tidak mewakili pendekatan polinomial parabola dan kubik yang digunakan kedua metode.
+
+Jika pengguna memilih Trapesium (Metode Pias) atau Trapesium (Newton-Cotes), bentuk geometris pendekatannya tetap berupa trapesium. Perbedaan informasi yang ditampilkan terletak pada penjelasan konsep dan kelompok metode yang dipilih, bukan pada bentuk perhitungan grafik.
+
+Apabila pengguna menggunakan input tabel, aplikasi dapat menampilkan titik-titik data dan bentuk pendekatan berdasarkan nilai yang tersedia. Kurva fungsi asli hanya ditampilkan apabila persamaan fungsi diketahui atau dapat dibentuk secara sah dari data yang dimasukkan.
+
+
+
+7.5 Validasi Input
+
+Aplikasi melakukan pemeriksaan terhadap data masukan sebelum perhitungan dijalankan. Validasi diperlukan untuk menghindari kesalahan perhitungan dan memastikan bahwa metode yang dipilih dapat diterapkan pada data tersebut.
+
+Pemeriksaan yang direncanakan meliputi:
+
+1. Pemeriksaan fungsi matematika
+   - Persamaan fungsi tidak boleh kosong.
+   - Persamaan harus dapat dibaca dan dievaluasi oleh program.
+   - Fungsi harus dapat dihitung pada titik-titik yang diperlukan oleh metode.
+   - Jika terdapat kesalahan penulisan atau fungsi tidak terdefinisi pada titik tertentu, aplikasi menampilkan pesan yang menjelaskan masalahnya.
+
+
+2. Pemeriksaan batas integral
+   - Batas bawah dan batas atas harus diisi dengan nilai yang valid.
+   - Nilai batas harus dapat digunakan untuk membentuk interval integrasi.
+   - Aplikasi memeriksa agar batas yang dimasukkan tidak kosong atau bukan angka.
+
+
+3. Pemeriksaan jumlah pias
+   - Jumlah pias harus berupa bilangan bulat positif.
+   - Rectangle Rule, Trapezoidal Rule, dan Midpoint Rule memerlukan jumlah pias minimal satu.
+   - Simpson 1/3 komposit memerlukan jumlah pias genap.
+   - Simpson 3/8 komposit memerlukan jumlah pias yang merupakan kelipatan tiga.
+
+
+4. Pemeriksaan tabel data
+   - Nilai x dan f(x) harus diisi secara berpasangan.
+   - Data tidak boleh kosong dan harus berupa nilai numerik yang valid.
+   - Nilai x harus disusun secara berurutan.
+   - Untuk metode yang mensyaratkan jarak seragam, selisih antar nilai x harus sama.
+
+
+5. Pemeriksaan kesesuaian metode
+   - Aplikasi memeriksa apakah jumlah pias dan bentuk data sesuai dengan persyaratan metode terpilih.
+   - Jika persyaratan tidak terpenuhi, perhitungan untuk metode tersebut tidak dijalankan.
+   - Aplikasi memberikan pesan atau petunjuk perbaikan yang jelas.
+
+
+6. Pemeriksaan pilihan Metode Trapesium
+   - Pengguna hanya memilih satu versi Trapesium dalam satu proses perhitungan.
+   - Jika pengguna memilih Trapesium (Metode Pias), penjelasan yang ditampilkan mengikuti kelompok Metode Pias.
+   - Jika pengguna memilih Trapesium (Newton-Cotes), penjelasan yang ditampilkan mengikuti kelompok Newton-Cotes.
+   - Kedua pilihan menggunakan dasar perhitungan yang sama.
+
+Jika input tidak memenuhi ketentuan, aplikasi menampilkan pesan kesalahan atau petunjuk perbaikan yang jelas. Validasi dilakukan sebelum proses perhitungan agar program tidak menghasilkan nilai yang keliru akibat data yang tidak sesuai.
+
+
+
+7.6 Ketepatan Perhitungan dan Pengujian
+
+Ketepatan matematika menjadi prioritas utama dalam pengembangan aplikasi. Setiap metode harus menerapkan rumus dan ketentuan yang sesuai dengan rancangan metode pada bagian 6.
+
+Pengujian aplikasi direncanakan melalui beberapa tahap:
+
+1. Pengujian rumus
+   Memeriksa kesesuaian rumus yang diterapkan dalam program dengan rumus metode integrasi numerik yang telah ditetapkan.
+
+2. Pengujian langkah perhitungan
+   Memeriksa nilai lebar pias, titik perhitungan, nilai fungsi, substitusi rumus, dan operasi matematika yang ditampilkan aplikasi.
+
+3. Pengujian dengan perhitungan manual
+   Membandingkan hasil perhitungan program dengan perhitungan manual untuk memastikan bahwa proses dan hasilnya sesuai.
+
+4. Pengujian dengan nilai integral eksak
+   Jika fungsi memiliki integral eksak yang dapat ditentukan, hasil numerik dibandingkan dengan nilai eksak untuk mengetahui selisih atau galat pendekatan.
+
+5. Pengujian visualisasi
+   Memastikan grafik menampilkan bentuk pendekatan yang sesuai dengan metode, termasuk persegi panjang, trapesium, parabola, dan polinomial kubik.
+
+6. Pengujian validasi input
+   Menguji input kosong, fungsi yang tidak valid, batas integral yang tidak sesuai, jumlah pias yang tidak memenuhi ketentuan, serta tabel data yang tidak berurutan atau tidak memiliki jarak seragam.
+
+7. Pengujian mode perhitungan
+   Memastikan mode perhitungan satu metode dan mode perbandingan metode berjalan sesuai rancangan.
+
+8. Pengujian dua versi Trapesium
+   Memastikan pilihan Trapesium (Metode Pias) dan Trapesium (Newton-Cotes) dapat dipilih secara terpisah, hanya satu versi digunakan dalam satu perhitungan, serta keduanya menghasilkan pendekatan numerik yang sama apabila menggunakan input yang sama.
+
+Melalui pengujian tersebut, aplikasi diharapkan dapat menghasilkan perhitungan yang benar, menampilkan proses yang dapat diperiksa, dan menyajikan grafik yang sesuai dengan metode integrasi yang digunakan.
