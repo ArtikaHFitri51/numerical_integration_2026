@@ -1,0 +1,10 @@
+RANCANGAN FITUR APLIKASI
+Proyek Tugas 2 Komputasi Numerik
+Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
+
+
+7. RANCANGAN FITUR APLIKASI
+
+Aplikasi integrasi numerik dirancang untuk membantu pengguna menghitung nilai integral tentu menggunakan metode-metode yang telah dibahas pada bagian rancangan metode. Aplikasi dikembangkan menggunakan Python dan Streamlit dengan tujuan menyediakan proses perhitungan yang sistematis, hasil yang mudah diperiksa, serta visualisasi grafik yang menyesuaikan metode integrasi yang dipilih.
+
+Secara matematis, aplikasi mencakup lima metode yang berbeda, yaitu Rectangle Rule, Trapezoidal Rule, Midpoint Rule, Simpson 1/3, dan Simpson 3/8. Namun, pilihan Trapezoidal Rule ditampilkan dalam dua versi berdasarkan kelompok pembahasannya, yaitu Trapesium (Metode Pias) dan Trapesium (Newton-Cotes). Dengan demikian, terdapat enam pilihan versi pada bagian pemilihan metode. Pengguna hanya memilih satu versi untuk satu proses perhitungan. Kedua versi Trapesium menggunakan dasar rumus dan algoritma perhitungan yang sama, sedangkan penjelasan konsep yang ditampilkan mengikuti kelompok metode yang dipilih.
