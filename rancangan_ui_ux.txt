@@ -1,3 +1,41 @@
 RANCANGAN TAMPILAN UI/UX APLIKASI
 Proyek Tugas 2 Komputasi Numerik
 Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
+
+
+
+8. Rancangan Tampilan Antarmuka dan Pengalaman Pengguna (UI/UX)
+
+Aplikasi Integrasi Numerik dirancang menggunakan tema visual Frozen Aurora. Tema ini terinspirasi dari perpaduan warna biru kehijauan (teal), warna gelap, dan aksen keemasan lembut (Aurora Gold). Konsep visual tersebut digunakan untuk membangun tampilan aplikasi yang modern, konsisten, nyaman dilihat, serta tetap mengutamakan kemudahan penggunaan.
+
+Rancangan UI/UX tidak hanya berfokus pada pemilihan warna, tetapi juga memperhatikan susunan halaman, penempatan komponen, keterbacaan informasi, dan alur penggunaan aplikasi. Pengguna diharapkan dapat memasukkan data, memilih metode integrasi numerik, menjalankan perhitungan, serta memahami hasil perhitungan melalui langkah-langkah yang tersusun dengan jelas.
+
+
+
+8.1 Palet Warna
+
+Tema Frozen Aurora menggunakan enam warna utama sebagai dasar tampilan aplikasi.
+
+| Nama Warna | Kode Hex | Fungsi Utama |
+|---|---|---|
+| Glacial Sky | #72BFC1 | Identitas visual dan elemen informasi |
+| Arctic Fjord | #42808B | Panel, bagian pendukung, dan elemen navigasi |
+| Ice Cavern | #20505A | Latar panel atau area konten tertentu |
+| Polar Night | #0A2A31 | Warna dasar untuk latar dan area utama |
+| Midnight Frost | #031014 | Latar gelap utama aplikasi |
+| Aurora Gold (Aksen) | #E8B86D | Aksen tombol utama, hasil penting, dan penanda tertentu |
+
+
+
+8.2 Penerapan Warna
+
+Setiap warna digunakan berdasarkan fungsi agar tampilan aplikasi tetap konsisten dan tidak terlalu ramai.
+
+- Midnight Frost digunakan sebagai warna latar utama untuk memberikan kesan gelap dan menjadi dasar tema aplikasi.
+- Polar Night digunakan sebagai warna pendukung pada area utama atau bagian halaman yang membutuhkan perbedaan tingkat latar.
+- Ice Cavern digunakan pada panel, wadah informasi, atau bagian konten agar elemen di dalamnya dapat dibedakan dari latar utama.
+- Arctic Fjord digunakan untuk elemen pendukung seperti panel tambahan, navigasi, atau pembatas visual.
+- Glacial Sky digunakan untuk identitas visual, judul bagian tertentu, informasi, dan elemen yang perlu terlihat jelas.
+- Aurora Gold digunakan secara terbatas sebagai aksen, terutama pada tombol utama, penanda pilihan, dan hasil perhitungan yang perlu mendapat perhatian pengguna.
+
+Penggunaan warna perlu memperhatikan kontras antara teks dan latar belakang. Teks utama harus mudah dibaca, sedangkan warna aksen digunakan secukupnya agar tidak mengganggu fokus pengguna terhadap informasi perhitungan.
