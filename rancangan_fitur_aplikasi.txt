@@ -3,7 +3,7 @@ Proyek Tugas 2 Komputasi Numerik
 Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
 
 
-7. RANCANGAN FITUR APLIKASI
+1. RANCANGAN FITUR APLIKASI
 
 Aplikasi integrasi numerik dirancang untuk membantu pengguna menghitung nilai integral tentu menggunakan metode-metode yang telah dibahas pada bagian rancangan metode. Aplikasi dikembangkan menggunakan Python dan Streamlit dengan tujuan menyediakan proses perhitungan yang sistematis, hasil yang mudah diperiksa, serta visualisasi grafik yang menyesuaikan metode integrasi yang dipilih.
 
@@ -11,7 +11,7 @@ Secara matematis, aplikasi mencakup lima metode yang berbeda, yaitu Rectangle Ru
 
 
 
-7.1 Jenis Input
+2. Jenis Input
 
 Aplikasi menyediakan dua pilihan input agar pengguna dapat melakukan perhitungan berdasarkan bentuk data yang dimiliki.
 
@@ -43,7 +43,7 @@ Kedua jenis input tersebut disediakan agar pengguna dapat memilih cara memasukka
 
 
 
-7.2 Mode Perhitungan
+3. Mode Perhitungan
 
 Aplikasi menyediakan dua mode penggunaan, yaitu perhitungan satu metode dan perbandingan metode.
 
@@ -81,7 +81,7 @@ Jika nilai integral eksak dapat ditentukan dari fungsi yang dimasukkan, aplikasi
 
 
 
-7.3 Langkah Perhitungan Sistematis
+4. Langkah Perhitungan Sistematis
 
 Setiap hasil perhitungan harus disajikan secara berurutan dan tidak langsung menampilkan hasil akhir. Penyajian langkah perhitungan dibuat agar pengguna dapat memahami proses penerapan rumus dan memeriksa setiap operasi matematika yang dilakukan aplikasi.
 
@@ -121,7 +121,7 @@ Dengan susunan tersebut, pengguna dapat mengikuti proses perhitungan mulai dari 
 
 
 
-7.4 Visualisasi Grafik
+5. Visualisasi Grafik
 
 Aplikasi menyediakan grafik dinamis yang dibentuk berdasarkan fungsi atau data yang dimasukkan pengguna dan metode integrasi yang dipilih. Grafik bukan gambar statis yang ditempelkan, melainkan dihasilkan berdasarkan input dan perhitungan aktual aplikasi.
 
@@ -157,7 +157,7 @@ Apabila pengguna menggunakan input tabel, aplikasi dapat menampilkan titik-titik
 
 
 
-7.5 Validasi Input
+6. Validasi Input
 
 Aplikasi melakukan pemeriksaan terhadap data masukan sebelum perhitungan dijalankan. Validasi diperlukan untuk menghindari kesalahan perhitungan dan memastikan bahwa metode yang dipilih dapat diterapkan pada data tersebut.
 
@@ -206,7 +206,7 @@ Jika input tidak memenuhi ketentuan, aplikasi menampilkan pesan kesalahan atau p
 
 
 
-7.6 Ketepatan Perhitungan dan Pengujian
+7. Ketepatan Perhitungan dan Pengujian
 
 Ketepatan matematika menjadi prioritas utama dalam pengembangan aplikasi. Setiap metode harus menerapkan rumus dan ketentuan yang sesuai dengan rancangan metode pada bagian 6.
 
