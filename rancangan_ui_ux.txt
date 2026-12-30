@@ -4,38 +4,124 @@ Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
 
 
 
-8. Rancangan Tampilan Antarmuka dan Pengalaman Pengguna (UI/UX)
+## 8. Rancangan Tampilan (UI/UX)
 
-Aplikasi Integrasi Numerik dirancang menggunakan tema visual Frozen Aurora. Tema ini terinspirasi dari perpaduan warna biru kehijauan (teal), warna gelap, dan aksen keemasan lembut (Aurora Gold). Konsep visual tersebut digunakan untuk membangun tampilan aplikasi yang modern, konsisten, nyaman dilihat, serta tetap mengutamakan kemudahan penggunaan.
-
-Rancangan UI/UX tidak hanya berfokus pada pemilihan warna, tetapi juga memperhatikan susunan halaman, penempatan komponen, keterbacaan informasi, dan alur penggunaan aplikasi. Pengguna diharapkan dapat memasukkan data, memilih metode integrasi numerik, menjalankan perhitungan, serta memahami hasil perhitungan melalui langkah-langkah yang tersusun dengan jelas.
+Aplikasi menggunakan tema visual Frozen Aurora — Interactive Numerical World. Tema ini terinspirasi dari perpaduan warna biru kehijauan (teal), warna gelap, dan aksen keemasan lembut (Aurora Gold). Tampilan dirancang dengan nuansa futuristik, imersif, dan interaktif, tetapi tetap menjaga keterbacaan serta kenyamanan pengguna ketika mempelajari materi dan melakukan perhitungan integrasi numerik.
 
 
 
-8.1 Palet Warna
+### 8.1 Palet Warna
 
-Tema Frozen Aurora menggunakan enam warna utama sebagai dasar tampilan aplikasi.
-
-| Nama Warna | Kode Hex | Fungsi Utama |
-|---|---|---|
-| Glacial Sky | #72BFC1 | Identitas visual dan elemen informasi |
-| Arctic Fjord | #42808B | Panel, bagian pendukung, dan elemen navigasi |
-| Ice Cavern | #20505A | Latar panel atau area konten tertentu |
-| Polar Night | #0A2A31 | Warna dasar untuk latar dan area utama |
-| Midnight Frost | #031014 | Latar gelap utama aplikasi |
-| Aurora Gold (Aksen) | #E8B86D | Aksen tombol utama, hasil penting, dan penanda tertentu |
+| Nama Warna | Kode Hex |
+|---|---|
+| Glacial Sky | #72BFC1 |
+| Arctic Fjord | #42808B |
+| Ice Cavern | #20505A |
+| Polar Night | #0A2A31 |
+| Midnight Frost | #031014 |
 
 
 
-8.2 Penerapan Warna
+### 8.2 Penerapan Warna
 
-Setiap warna digunakan berdasarkan fungsi agar tampilan aplikasi tetap konsisten dan tidak terlalu ramai.
+- Midnight Frost dan Polar Night digunakan sebagai warna dasar atau latar utama aplikasi.
+- Ice Cavern dan Arctic Fjord digunakan untuk panel, kartu, dan elemen pendukung.
+- Glacial Sky digunakan untuk identitas visual, informasi, dan elemen yang perlu terlihat jelas.
+- Aurora Gold digunakan secara terbatas sebagai aksen pada tombol utama, hasil penting, dan penanda tertentu.
+- Kombinasi warna memperhatikan kontras agar teks, rumus, angka, dan informasi tetap mudah dibaca.
 
-- Midnight Frost digunakan sebagai warna latar utama untuk memberikan kesan gelap dan menjadi dasar tema aplikasi.
-- Polar Night digunakan sebagai warna pendukung pada area utama atau bagian halaman yang membutuhkan perbedaan tingkat latar.
-- Ice Cavern digunakan pada panel, wadah informasi, atau bagian konten agar elemen di dalamnya dapat dibedakan dari latar utama.
-- Arctic Fjord digunakan untuk elemen pendukung seperti panel tambahan, navigasi, atau pembatas visual.
-- Glacial Sky digunakan untuk identitas visual, judul bagian tertentu, informasi, dan elemen yang perlu terlihat jelas.
-- Aurora Gold digunakan secara terbatas sebagai aksen, terutama pada tombol utama, penanda pilihan, dan hasil perhitungan yang perlu mendapat perhatian pengguna.
+Desain dibuat dengan prinsip sederhana, modern, nyaman dilihat, dan mudah digunakan, tanpa menghilangkan karakter visual Frozen Aurora.
 
-Penggunaan warna perlu memperhatikan kontras antara teks dan latar belakang. Teks utama harus mudah dibaca, sedangkan warna aksen digunakan secukupnya agar tidak mengganggu fokus pengguna terhadap informasi perhitungan.
+
+
+### 8.3 Tata Letak dan Navigasi
+
+Aplikasi menggunakan kombinasi navigasi atas (top navigation) dan sidebar. Pada desktop, sidebar dapat ditampilkan untuk membantu pengguna berpindah halaman, sedangkan pada perangkat mobile sidebar menjadi menu yang dapat dibuka dan ditutup. Navigasi atas tetap dibuat ringkas agar pengguna mudah mengenali bagian aplikasi.
+
+Rancangan halaman aplikasi meliputi:
+
+
+**1. Beranda (Home)**
+
+- Menampilkan latar visual Frozen Aurora dengan efek aurora yang bergerak.
+- Menampilkan judul utama Numerical Integration dan deskripsi singkat aplikasi.
+- Menyediakan tombol Explore Application untuk menuju Dashboard.
+- Menampilkan navigasi utama agar pengguna dapat mengenali bagian-bagian aplikasi.
+
+
+**2. Dashboard**
+
+Dashboard menjadi pusat informasi dan akses ke fitur aplikasi. Bagian-bagiannya meliputi:
+
+- Welcome Section: pesan pembuka, deskripsi aplikasi, dan visual Frozen Aurora.
+- Quick Access: kartu akses cepat menuju halaman Perhitungan serta Panduan Penggunaan dan Simulasi.
+- Explore Numerical Methods: menampilkan lima metode, yaitu Rectangle Rule, Trapezoidal Rule, Midpoint Rule, Simpson 1/3 Rule, dan Simpson 3/8 Rule. Ketika dipilih, setiap metode menampilkan pop-up atau modal berisi penjelasan, diagram atau grafik, rumus, keterangan simbol, prinsip metode, dan contoh. Tersedia tombol untuk menuju halaman Perhitungan.
+- Learning Highlight: satu panel visualisasi interaktif yang menampilkan konsep integrasi numerik, misalnya luas daerah di bawah kurva atau perubahan jumlah pias. Bagian ini dibuat lapang dan tidak dipenuhi terlalu banyak kartu.
+- Getting Started: ajakan atau tombol untuk mulai menggunakan Panduan dan Simulasi atau langsung menuju Perhitungan.
+
+Trapezoidal Rule ditampilkan sebagai satu metode pada bagian pengenalan. Pada halaman Perhitungan, pilihan kategorinya tetap dibedakan menjadi Metode Pias dan Newton-Cotes sesuai rancangan metode. Keduanya merupakan aturan trapesium yang sama secara perhitungan, tetapi penjelasannya mengikuti kategori yang dipilih.
+
+
+**3. Panduan Penggunaan dan Simulasi**
+
+- Menyediakan area pemutar video tutorial yang ditampilkan berdampingan dengan panduan tertulis pada layar desktop.
+- Pada perangkat mobile, video dan panduan disusun secara vertikal.
+- Di bawah panduan tersedia simulasi interaktif yang memungkinkan pengguna mengubah fungsi, batas integrasi, metode, dan jumlah pias.
+- Hasil simulasi sederhana ditampilkan pada halaman yang sama setelah pengguna menjalankan simulasi.
+- Pengguna tidak diarahkan berpindah halaman secara otomatis. Tombol atau tautan disediakan untuk kembali ke Dashboard atau membuka halaman Perhitungan lengkap.
+
+
+**4. Perhitungan**
+
+- Pada desktop, area input ditempatkan di sisi kiri dan ringkasan hasil di sisi kanan.
+- Pada perangkat mobile, area input ditampilkan terlebih dahulu, kemudian hasil perhitungan di bawahnya.
+- Input mendukung fungsi f(x) atau data tabel sesuai rancangan fitur aplikasi, termasuk batas integrasi dan jumlah pias apabila diperlukan.
+- Pengguna dapat memilih satu metode untuk melihat proses perhitungan secara terperinci atau menggunakan mode perbandingan metode.
+- Ringkasan hasil dan grafik ditampilkan pada panel hasil.
+- Tabel nilai, tahapan perhitungan sistematis, substitusi rumus, operasi perhitungan, dan analisis ditempatkan pada area yang lebih lebar di bawah panel input dan hasil agar tidak terasa sempit.
+- Hasil perhitungan hanya ditampilkan setelah pengguna menjalankan proses perhitungan.
+
+
+
+### 8.4 Tipografi dan Ikon
+
+- Judul utama menggunakan jenis huruf modern dengan karakter tegas dan bersih untuk memberikan kesan futuristik yang sesuai dengan Frozen Aurora.
+- Subjudul dan heading menggunakan jenis huruf sederhana dengan ketebalan yang sesuai untuk memperjelas hierarki informasi.
+- Teks isi menggunakan jenis huruf yang sederhana, mudah dibaca, dan nyaman untuk penggunaan dalam waktu lama.
+- Rumus dan angka ditampilkan dengan format yang rapi, konsisten, dan mudah dibedakan dari teks penjelasan.
+- Ikon menggunakan gaya minimalis dan modern dengan warna yang selaras dengan palet Frozen Aurora.
+- Efek cahaya lembut dapat diterapkan pada beberapa ikon atau elemen penting secara terbatas, tanpa mengganggu keterbacaan.
+
+Secara keseluruhan, tipografi dibuat sederhana dan modern. Kesan futuristik lebih banyak dibangun melalui perpaduan warna, tata letak, animasi, dan efek visual, bukan dengan menggunakan jenis huruf dekoratif secara berlebihan.
+
+
+
+### 8.5 Animasi dan Efek Interaktif
+
+Aplikasi menggunakan animasi yang cukup aktif untuk memperkuat konsep Frozen Aurora — Interactive Numerical World. Animasi diterapkan pada beberapa bagian aplikasi agar pengalaman penggunaan terasa hidup dan interaktif.
+
+- **Aurora Background:** gradasi warna teal dan biru gelap bergerak perlahan sebagai latar visual aplikasi.
+- **Floating Light Particles:** partikel cahaya kecil bergerak lembut sebagai elemen dekoratif.
+- **Interactive Cards:** kartu dapat menampilkan efek glow, perubahan cahaya, atau sedikit gerakan ketika diarahkan atau disentuh.
+- **Interactive Buttons:** tombol memiliki respons visual ketika diarahkan atau ditekan, misalnya perubahan cahaya atau efek tekan.
+- **Page Transition:** perpindahan halaman menggunakan transisi halus seperti fade atau slide. Elemen halaman dapat muncul secara bertahap.
+- **Animated Graphs:** grafik kurva, titik evaluasi, dan pendekatan luas area dapat ditampilkan dengan animasi ketika visualisasi dimunculkan.
+- **Result Animation:** ringkasan atau nilai hasil akhir dapat ditampilkan dengan transisi sederhana setelah perhitungan selesai.
+
+Animasi dibuat cukup hidup, tetapi tetap terkontrol. Efek tidak boleh mengganggu pembacaan rumus, tabel, dan tahapan perhitungan. Animasi juga perlu dioptimalkan agar tidak memperlambat aplikasi, terutama ketika diakses melalui perangkat mobile.
+
+
+
+### 8.6 Responsivitas dan Kenyamanan Penggunaan
+
+Tampilan aplikasi dirancang responsif agar dapat menyesuaikan ukuran layar desktop, laptop, maupun perangkat mobile.
+
+- **Desktop dan laptop:** menggunakan tata letak yang lebih luas dengan navigasi atas dan sidebar. Area input dan hasil dapat ditampilkan berdampingan apabila ruang layar mencukupi.
+- **Mobile atau HP:** elemen disusun secara vertikal agar tidak terlalu padat. Sidebar menjadi menu yang dapat dibuka dan ditutup, sedangkan navigasi atas tetap ringkas.
+- **Kartu dan panel:** ukuran, jarak, dan susunan elemen menyesuaikan lebar layar agar tidak saling bertumpuk.
+- **Rumus dan tabel:** ditampilkan dengan ukuran dan tata letak yang tetap mudah dibaca, tidak terpotong, serta tidak menyebabkan halaman melebar secara berlebihan.
+- **Grafik:** menyesuaikan lebar layar dan tetap mempertahankan informasi penting.
+- **Animasi:** dapat disederhanakan pada perangkat dengan kemampuan terbatas agar aplikasi tetap responsif.
+- **Kenyamanan visual:** memperhatikan jarak antar-elemen, kontras warna, ukuran teks, dan ruang kosong agar tampilan tidak terasa sesak atau melelahkan.
+
+Prinsip utama responsivitas adalah menjaga agar seluruh fitur tetap dapat digunakan dengan nyaman pada berbagai ukuran layar tanpa menghilangkan karakter visual Frozen Aurora.
