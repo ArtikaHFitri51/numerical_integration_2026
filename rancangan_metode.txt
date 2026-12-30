@@ -3,7 +3,7 @@ Proyek Tugas 2 Komputasi Numerik
 Aplikasi Integrasi Numerik Menggunakan Python dan Streamlit
 
 
-6. RANCANGAN METODE INTEGRASI NUMERIK
+1. RANCANGAN METODE INTEGRASI NUMERIK
 
 Bagian ini menjelaskan metode-metode integrasi numerik yang direncanakan untuk diterapkan dalam aplikasi. Metode dibagi menjadi dua kelompok utama, yaitu Metode Pias dan Metode Newton-Cotes. Setiap kelompok memiliki pendekatan yang berbeda dalam memperkirakan nilai integral tentu.
 
@@ -19,7 +19,7 @@ f(x) = fungsi yang akan diintegralkan.
 
 
 
-6.1 Metode Pias
+1.1 Metode Pias
 
 Metode Pias merupakan salah satu pendekatan untuk memperkirakan nilai integral tentu dengan membagi daerah integrasi menjadi beberapa bagian atau pias. Setiap pias digunakan untuk memperkirakan sebagian luas daerah di bawah kurva. Seluruh perkiraan luas pias kemudian dijumlahkan untuk memperoleh pendekatan nilai integral.
 
@@ -102,7 +102,7 @@ f(xᵢ₊₁/₂) = nilai fungsi pada titik tengah setiap pias.
 
 
 
-6.2 Metode Newton-Cotes
+1.2 Metode Newton-Cotes
 
 Metode Newton-Cotes merupakan metode integrasi numerik yang menggunakan pendekatan polinomial untuk memperkirakan nilai integral tentu. Pada metode ini, fungsi f(x) dihampiri menggunakan polinomial interpolasi. Selanjutnya, polinomial tersebut diintegralkan untuk memperoleh pendekatan nilai integral.
 
@@ -183,7 +183,7 @@ Materi presentasi dosen menyebut Simpson 3/8 sebagai pendekatan menggunakan fung
 
 
 
-6.3 Metode yang Digunakan dalam Aplikasi
+2. Metode yang Digunakan dalam Aplikasi
 
 Berdasarkan pembagian kelompok metode dan rancangan yang telah ditentukan, aplikasi akan menyediakan pilihan metode sebagai berikut:
 
@@ -203,11 +203,11 @@ Gauss Quadrature tidak dimasukkan ke dalam rancangan awal aplikasi karena materi
 
 
 
-6.4 Jenis Data Masukan
+3. Jenis Data Masukan
 
 Aplikasi direncanakan menerima dua jenis masukan:
 
-1. Fungsi Matematika
+3.1 Fungsi Matematika
 
 Pengguna memasukkan:
 - Persamaan fungsi f(x), misalnya x**2 + 2*x + 1.
@@ -217,7 +217,7 @@ Pengguna memasukkan:
 
 Dari masukan tersebut, aplikasi akan menentukan titik-titik perhitungan, menghitung nilai fungsi pada titik yang diperlukan, dan menerapkan rumus metode yang dipilih.
 
-2. Tabel Data
+3.2 Tabel Data
 
 Pengguna memasukkan pasangan nilai x dan f(x). Data tersebut digunakan sebagai dasar perhitungan numerik tanpa harus memasukkan persamaan fungsi secara langsung.
 
@@ -225,7 +225,7 @@ Untuk metode komposit yang memerlukan jarak seragam, nilai x harus disusun secar
 
 
 
-6.5 Ketentuan Umum Penerapan Metode
+4. Ketentuan Umum Penerapan Metode
 
 Agar perhitungan dapat dilakukan dengan benar, beberapa ketentuan umum yang perlu diperhatikan adalah:
 
