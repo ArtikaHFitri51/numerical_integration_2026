@@ -28,13 +28,27 @@ Aplikasi menyediakan dua pilihan mode input:
 
 ## 4. Teknologi yang Digunakan
 
-**1. Python**
+**4.1 Platform dan Tools**
 
-**2. Streamlit**
+**1. Python** — bahasa pemrograman untuk implementasi algoritma integrasi numerik.
 
-**3. GitHub**
+**2. Streamlit** — framework untuk membangun aplikasi berbasis web.
 
-**4. Streamlit Community Cloud**
+**3. Google Colab** — lingkungan pengembangan dan pengujian algoritma integrasi numerik.
+
+**4. GitHub** — platform untuk menyimpan dan mengelola source code serta dokumentasi proyek.
+
+**5. Streamlit Community Cloud** — platform untuk deployment aplikasi agar dapat diakses secara online.
+
+**4.2 Library Python**
+
+**1. NumPy** — library untuk operasi numerik.
+
+**2. Pandas** — library untuk pengolahan data dan tabel.
+
+**3. Matplotlib** — digunakan untuk membuat visualisasi grafik hasil integrasi numerik.
+
+**4. SymPy** — digunakan untuk mengolah fungsi dan persamaan matematika.
 
 ## 5. Pengembangan Aplikasi
 
